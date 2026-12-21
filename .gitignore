@@ -21,8 +21,4 @@ public/samples/*
 
 # Opt-in violence model + ONNX Runtime, vendored by `npm run models:violence`
 public/ort/
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
 .gitignore
-config.bat
